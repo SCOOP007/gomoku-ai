@@ -1,0 +1,38 @@
+{
+  "name": "gomoku-ai",
+  "version": "1.0.0",
+  "description": "A tiny, dependency-free Gomoku (Five-in-a-Row) game with an alpha-beta AI, a fully unit-tested engine and a responsive Canvas UI.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "gomoku",
+    "five-in-a-row",
+    "renju",
+    "minimax",
+    "alpha-beta",
+    "game-ai",
+    "typescript",
+    "vite"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@types/node": "^22.5.0",
+    "eslint": "^9.9.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "typescript-eslint": "^8.2.0",
+    "vite": "^5.4.0",
+    "vitest": "^2.0.5"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Gomoku AI · Five-in-a-Row vs Alpha-Beta</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="head">
+        <h1>Gomoku <span>AI</span></h1>
+        <p class="tagline">Five-in-a-Row against an alpha-beta search engine.</p>
+      </header>
+
+      <section class="controls">
+        <label class="field">
+          <span>Difficulty</span>
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+        <button id="new-game" type="button">New Game</button>
+        <button id="undo" type="button">Undo</button>
+        <div id="status" class="status">Your turn — Black</div>
+        <div class="meta">Moves: <span id="moves">0</span></div>
+      </section>
+
+      <div class="board-wrap">
+        <canvas id="board"></canvas>
+      </div>
+
+      <footer class="foot">
+        <p>You play <strong>Black</strong> and move first. Connect five in a row — horizontally, vertically, or diagonally — to win.</p>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>
